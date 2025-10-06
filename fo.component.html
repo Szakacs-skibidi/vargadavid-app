@@ -1,0 +1,17 @@
+<h2>Európa országai</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Ország</th>
+      <th>Főváros</th>
+      <th>Népesség</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let o of orszagok">
+      <td>{{o.name}}</td>
+      <td>{{o.capital}}</td>
+      <td>{{o.pop | number}}</td>
+    </tr>
+  </tbody>
+</table>
